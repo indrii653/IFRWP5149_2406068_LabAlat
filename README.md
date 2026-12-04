@@ -2,7 +2,7 @@
 
 ### Praktikum Analisis Desain Berorientasi Objek
 
-- 🌱 I'm currently learning **Penulisan Skenario Use Case**
+- 🌱 I'm currently learning CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN
 
 - 📫 How to reach me **stindri06@gmail.com**
 
